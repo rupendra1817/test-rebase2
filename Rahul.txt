@@ -13,3 +13,8 @@ London
 Peris
 Japan1
 Delhi
+
+Azamgarh
+Balia
+Gorakhpur
+Lucknow
