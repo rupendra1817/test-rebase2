@@ -18,3 +18,7 @@ Azamgarh
 Balia
 Gorakhpur
 Lucknow
+
+Apple
+Banana
+Coconut
