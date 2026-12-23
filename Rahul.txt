@@ -22,3 +22,8 @@ Lucknow
 Apple
 Banana
 Coconut
+
+Rubber
+Pencel
+Cutter
+Drawing box
