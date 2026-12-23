@@ -25,3 +25,5 @@ Coconut
 
 Rubber
 Pencel
+Cutter
+Drawing box
